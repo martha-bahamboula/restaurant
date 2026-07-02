@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveurs du Congo</title>
+
+    <!-- Lien vers le CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Saveurs du Congo</h1>
+
+    <nav aria-label="Menu principal">
+        <ul>
+            <li><a href="#entrees">Entrées</a></li>
+            <li><a href="#plats">Plats</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#boissons">Boissons</a></li>
+            <li><a href="#special">Spécial du jour</a></li>
+            <li><a href="#reservation">Réservation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="special" aria-labelledby="titre-special">
+    <h2 id="titre-special">Spécial du jour</h2>
+    <article>
+        <h3>poulet aux Aubergines</h3>
+        <img src="../images/pouletauaubergine.jpg" alt="poulet aux Aubergines" >
+       <p>Poulet doux accompagné d'aubergines savoureuses.</p>
+        <p><strong>Prix :</strong> 12 000 FCFA</p>
+    </article>
+</section>
+
+<section id="entrees">
+    <h2>Entrées</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Description</th>
+                <th>Prix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Saka-saka</td>
+                <td>Feuilles de manioc pilées avec huile de palme</td>
+                <td>3 000 FCFA</td>
+            </tr>
+            <tr>
+                <td>Fumbwa</td>
+                <td>Feuilles sauvages mijotées aux arachides</td>
+                <td>3 500 FCFA</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="plats">
+    <h2>Plats principaux</h2>
+
+    <article>
+        <h3>Haricots rouges</h3>
+       <img src="../images/haricot.jpg"alt="Haricots rouges">
+        <p>Haricots rouges à la sauce tomate.</p>
+        <p>Ingrédients : poulet, pâte d’arachide, huile de palme, épices.</p>
+        <p>Prix : 8 000 FCFA</p>
+    </article>
+
+    <article>
+        <h3>Brochettes de fruits</h3>
+        <img src="../images/brochette.jpg" alt="brochette">
+        <p>Délicieuses brochettes de fruits.</p>
+        <p>Ingrédients : concombres, tomates, oignons, épices.</p>
+        <p>Prix : 7 500 FCFA</p>
+    </article>
+
+    <article>
+        <h3>Poulet aux Aubergines</h3>
+        <img src="../images/pouletauaubergine.jpg" alt="poulet aux Aubergines">
+        <p>Poulet doux accompagné d'aubergines savoureuses.</p>
+        <p>Prix : 6 500 FCFA</p>
+    </article>
+</section>
+
+<section id="desserts">
+    <h2>Desserts</h2>
+
+    <ul>
+        <li>Makemba (banane plantain sucrée) - 2 000 FCFA</li>
+        <li>Fruits tropicaux frais - 2 500 FCFA</li>
+        <li>Beignets congolais - 1 500 FCFA</li>
+    </ul>
+</section>
+
+<section id="boissons">
+    <h2>Boissons</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Boisson</th>
+                <th>Type</th>
+                <th>Prix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Gingembre maison</td>
+                <td>Sans alcool</td>
+                <td>1 500 FCFA</td>
+            </tr>
+            <tr>
+                <td>Jus de bissap</td>
+                <td>Sans alcool</td>
+                <td>1 500 FCFA</td>
+            </tr>
+            <tr>
+                <td>Vin de palme</td>
+                <td>Traditionnel</td>
+                <td>2 000 FCFA</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="horaires">
+    <h2>Horaires d'ouverture</h2>
+    <p>Lundi - Dimanche : 10h00 - 22h00</p>
+</section>
+
+<section id="reservation">
+    <h2>Réservation</h2>
+
+    <form>
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telephone">Téléphone</label>
+        <input type="tel" id="telephone" name="telephone" required>
+
+        <label for="date">Date de réservation</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="personnes">Nombre de personnes</label>
+        <input type="number" id="personnes" name="personnes" min="1" max="20">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit">Réserver</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <h2>Contact</h2>
+    <address>
+        Restaurant Saveurs du Congo<br>
+        Pointe-Noire, Congo<br>
+        Téléphone : +242 06 454 06 50
+    </address>
+
+    <p>&copy; 2026 Saveurs du Congo - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
